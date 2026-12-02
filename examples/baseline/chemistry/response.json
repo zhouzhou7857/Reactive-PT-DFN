@@ -1,0 +1,21 @@
+{
+  "model": "A1*(1-exp(-k1*t))+A2*(1-exp(-k2*t)); L=0",
+  "Ca_mmol_kgw": 20.0,
+  "SO4_mmol_kgw": 20.0,
+  "temperature_C": 25.0,
+  "pH_input": "7.0 charge",
+  "fit_horizon_s": 70000000.0,
+  "reference_water_volume_m3": 0.050405322223849996,
+  "reference_head_drop_m": 0.02,
+  "reference_injection_duration_s": 10000000.0,
+  "reference_initial_mean_aperture_m": 1.2047489372293004e-05,
+  "geometry_sha256": "789b944bd57e0d3051e7e933237876bfe73c62dfffe821da344309e55de1020b",
+  "a1_m3": -1.166179416977532e-05,
+  "a2_m3": -6.661532897404438e-06,
+  "k1_s_inv": 0.0008389400441620419,
+  "k2_s_inv": 9.050377745422875e-05,
+  "rmse_m3": 1.6154411542565073e-07,
+  "r2": 0.9995896625557621,
+  "selected_sha256": "df204157b9bc6df91a3bda0ef915d899b4b06e9eb6f38752e995991129a947b9",
+  "phreeqc_input_sha256": "78301bb900d4fa3f39b2c3c949d8a05bda197b0a71eb7acb7e1344215803b11a"
+}

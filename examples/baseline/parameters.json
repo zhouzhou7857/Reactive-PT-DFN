@@ -1,0 +1,19 @@
+{
+  "head_in_m": 0.2,
+  "head_out_m": 0,
+  "duration_s": 6000000,
+  "particles": 1000000,
+  "transport_dt_s": 100,
+  "geometry_dt_s": 500,
+  "reaction_substream": 1,
+  "trace_particles": 1000000,
+  "trace_substream": 1001,
+  "trace_horizon_s": 1000000000000.0,
+  "trace_stages": [
+    0,
+    1
+  ],
+  "save_all_fields": false,
+  "chemistry_response": "chemistry/response.json",
+  "chemical_age_mode": "surface_weighted"
+}

@@ -1,0 +1,3 @@
+The project-wide Reactive PT-DFN license has yet to be specified.
+The source retains third-party copyright notices, including the terms for
+RngStream in src/RngStream/rngstream.cpp.
