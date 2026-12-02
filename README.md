@@ -23,7 +23,7 @@ cmake --build build --parallel 2
 ctest --test-dir build --output-on-failure
 ```
 
-CMake creates `build/ptdfn`. The Python runner requires Python 3.8 or later and uses the bundled example response coefficients directly. PHREEQC installation is optional for users who want to develop their own chemical response inputs.
+CMake creates `build/ptdfn`. The Python runner requires Python 3.8 or later and uses the bundled example response coefficients directly. PHREEQC calculaiton is optional for users who want to develop their own chemical response inputs.
 
 The build and example were tested on Ubuntu 26.04 with GCC 15.2, CMake 4.2, CGAL 6.1.1 and Boost 1.90.
 
