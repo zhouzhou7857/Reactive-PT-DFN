@@ -46,7 +46,7 @@ python3 run.py status --output results/quickstart
 
 The short run ends with `State: prefix_complete`. During computation, the solver writes details to `results/quickstart/reaction/run.log`.
 
-To run the full baseline, including passive tracer tests on the initial and final geometries, use the following command. The full reaction uses 1,000,000 particles and 6,000,000 s of simulated time. Allow sufficient runtime and disk space.
+To run the full baseline, including passive tracer tests on the initial and final geometries, use the following command. 
 
 ```bash
 python3 run.py run --output results/baseline
